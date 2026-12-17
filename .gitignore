@@ -5,3 +5,24 @@ node_modules/
 dist/
 coverage/
 /statson.bundle
+
+# skills:start
+/.agents/skills/brainstorming
+/.agents/skills/dispatching-parallel-agents
+/.agents/skills/domain-modeling
+/.agents/skills/executing-plans
+/.agents/skills/finishing-a-development-branch
+/.agents/skills/grilling
+/.agents/skills/humanizer
+/.agents/skills/ponytail
+/.agents/skills/receiving-code-review
+/.agents/skills/requesting-code-review
+/.agents/skills/subagent-driven-development
+/.agents/skills/systematic-debugging
+/.agents/skills/test-driven-development
+/.agents/skills/using-git-worktrees
+/.agents/skills/using-superpowers
+/.agents/skills/verification-before-completion
+/.agents/skills/writing-plans
+/.agents/skills/writing-skills
+# skills:end

@@ -1,0 +1,16 @@
+{
+  "name": "statson",
+  "version": "0.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.20.0"
+  },
+  "scripts": {
+    "skills:restore": "skills install --agent codex --frozen-lockfile --no-config",
+    "skills:list": "skills list --agent codex --no-config",
+    "skills:add": "skills add --project --agent codex --gitignore --no-config"
+  },
+  "devDependencies": {
+    "skills": "1.11.0"
+  }
+}
