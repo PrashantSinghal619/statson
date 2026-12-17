@@ -12,6 +12,17 @@ coverage/
 /.agents/skills/domain-modeling
 /.agents/skills/executing-plans
 /.agents/skills/finishing-a-development-branch
+/.agents/skills/founder-board
+/.agents/skills/founder-brand
+/.agents/skills/founder-cfo
+/.agents/skills/founder-competitors
+/.agents/skills/founder-consumer
+/.agents/skills/founder-launch
+/.agents/skills/founder-marketing
+/.agents/skills/founder-offer
+/.agents/skills/founder-ops
+/.agents/skills/founder-plan
+/.agents/skills/founder-pricing
 /.agents/skills/grilling
 /.agents/skills/humanizer
 /.agents/skills/ponytail

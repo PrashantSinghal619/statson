@@ -39,3 +39,4 @@ Commit the updated `skills-lock.json` and any changes to `.gitignore`. The insta
 | Grill With Docs | [grill-with-docs](../../.agents/skills/grill-with-docs/SKILL.md) | [Matt Pocock](https://github.com/mattpocock/skills), with relative paths for Codex |
 | Ponytail | `ponytail` | [Dietrich Gebert](https://github.com/DietrichGebert/ponytail) |
 | Astryx | [astryx](../../.agents/skills/astryx/SKILL.md) | Project entry point to [Meta Astryx](https://github.com/meta/astryx). CLI setup can follow once there is a frontend. |
+| Founder Skill | Start with `founder-board` for idea validation, or invoke a specific `founder-*` skill | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) |
