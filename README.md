@@ -8,4 +8,4 @@ Statson is an early concept for a sports web app that helps fans catch up after 
 - [AI ideas and open product questions](docs/product/brainstorm.md)
 - [Project skills and upstream sources](docs/development/skills.md)
 
-The repository follows GitHub’s [README convention](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) and keeps longer material under `docs/`. Product drafts live in `docs/product/`, setup notes in `docs/development/`, and agent skills in `skills/`.
+The repository follows GitHub’s [README convention](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) and keeps longer material under `docs/`. Product drafts live in `docs/product/`, setup notes in `docs/development/`, and agent skills in `.agents/skills/`.
