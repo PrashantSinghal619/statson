@@ -13,36 +13,41 @@ Statson is an early concept for a sports web app that helps fans catch up after 
 
 ### Clone and install
 
-In PowerShell:
-
-```powershell
+```bash
 git clone https://github.com/PrashantSinghal619/statson.git
 cd statson
-npm.cmd ci
-npm.cmd run skills:restore
-npm.cmd run skills:list
+npm ci
+npm run skills:restore
+npm run skills:list
 ```
-
-On macOS or Linux, use `npm` in place of `npm.cmd` for the install and skill commands.
 
 Open the repository root in Codex, Antigravity, or Claude Code. See the [development agent guide](docs/development/skills.md) for skill invocation and maintenance.
 
 ### Run the prototype locally
 
-When your checkout includes the prototype, verify the `preview:local` and `build` scripts are available in `package.json`. Check for an existing Portless route before starting the app:
+When your checkout includes the prototype, verify the `dev` and `build` scripts are available in `package.json`. Check for an existing Portless route before starting the app:
 
-```powershell
-npx.cmd --yes portless@0.17.0 list
+```bash
+npx --yes portless@0.17.0 list
 ```
 
 If the Statson route is absent, start the prototype:
 
-```powershell
-$env:Path = 'C:\Program Files\Git\usr\bin;' + $env:Path
-npm.cmd run preview:local
+```bash
+npx --yes portless@0.17.0 statson npm run dev
 ```
 
-Open [https://statson.localhost](https://statson.localhost) once Portless reports the app is ready. Press Ctrl+C in the terminal that started the preview to stop it. Run `npm.cmd run build` to verify the production build.
+Open [https://statson.localhost](https://statson.localhost) once Portless reports the app is ready. Press Ctrl+C in the terminal that started the preview to stop it. Run `npm run build` to verify the production build.
+
+### Windows notes
+
+In PowerShell, use `npm.cmd` and `npx.cmd` in place of `npm` and `npx`. If OpenSSL is missing from PATH and Git for Windows is installed in its default location, add its tools to the current terminal session:
+
+```powershell
+$env:Path = 'C:\Program Files\Git\usr\bin;' + $env:Path
+```
+
+The Windows preview command is `npx.cmd --yes portless@0.17.0 statson npm.cmd run dev`.
 
 - [Original project brief](docs/product/initial-draft.md)
 - [AI ideas and open product questions](docs/product/brainstorm.md)
