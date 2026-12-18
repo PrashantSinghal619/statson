@@ -2,9 +2,11 @@
 
 Working notes for product discovery. Every proposal here is open for discussion.
 
+See [the expanded AI use-case brainstorm](ai-use-cases.md) for more ideas, required data and possible discovery experiments.
+
 ## First pass
 
-**Candidate sports.** Football (soccer), cricket, basketball, tennis, and volleyball. This is a proposed lineup, with cricket included for its strength in South Asia. The first competition and target audience are open. [GWI global sports survey](https://www.gwi.com/blog/worlds-most-popular-sports?hs_amp=true) · [Nielsen Fan Insights](https://www.nielsen.com/news-center/2024/nielsen-sports-japan-report-ranking-the-popularity-of-17-sports-in-21-countries/)
+**Initial sports (confirmed).** Football (soccer), cricket, basketball, tennis, and Formula 1 (F1). The first competition and target audience are open.
 
 **Chatbot name.** Tally. Use “Ask Tally” for plain-language questions about recorded results and stats.
 
