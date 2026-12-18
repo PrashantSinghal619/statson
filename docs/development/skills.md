@@ -40,3 +40,4 @@ Commit the updated `skills-lock.json` and any changes to `.gitignore`. The insta
 | Ponytail | `ponytail` | [Dietrich Gebert](https://github.com/DietrichGebert/ponytail) |
 | Astryx | [astryx](../../.agents/skills/astryx/SKILL.md) | Project entry point to [Meta Astryx](https://github.com/meta/astryx). CLI setup can follow once there is a frontend. |
 | Founder Skill | Start with `founder-board` for idea validation, or invoke a specific `founder-*` skill | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) |
+| Startup Git Branching | [startup-git-branching](../../.agents/skills/startup-git-branching/SKILL.md) | Project Git branching strategy for trunk-based work and `exp/` / `spike/` experiments |
